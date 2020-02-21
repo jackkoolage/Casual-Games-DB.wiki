@@ -5,7 +5,7 @@
 * Easy to use
 * Portable with no installation
 * Advanced search by names types size...
-* Built-in download client with progress tracking
+* Built-in download client with a progress tracking
 * Contains games from:
 * * big fish games
 * * game house
