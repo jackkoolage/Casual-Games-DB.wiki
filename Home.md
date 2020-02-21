@@ -6,6 +6,7 @@
 * Portable with no installation
 * Advanced search by names types size...
 * Built-in download client with a progress tracking
+* from 2000s to 2020
 * Contains games from:
 * * big fish games
 * * game house
