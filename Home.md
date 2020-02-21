@@ -6,7 +6,14 @@
 * Portable with no installation
 * Advanced search by names types size...
 * Built-in download client with progress tracking
+* Contains games from:
+* * big fish games
+* * game house
+* * reflexive arcade
+* * iwin
+* * alwar
+* * yahoo games
+* * msn games
 
-
-
+<br>
 ![main](https://i.postimg.cc/nrMp4g14/Casual-Games-Store-OZb-RXIsa-N6.png)
