@@ -18,7 +18,7 @@
 * * msn games
 
 
-`Download Full Version (with screenshots/thumbnails) [243 MB]:` [https://github.com/jackkoolage/Casual-Games-DB/releases/download/0.0.0.4/Casual.Games.DB.-.Full.-.preview.4.7z](https://github.com/jackkoolage/Casual-Games-DB/releases/download/0.0.0.4/Casual.Games.DB.-.Full.-.preview.4.7z)<br>
+`Download Full Version (with screenshots/thumbnails) [243 MB]:` [Full](https://github.com/jackkoolage/Casual-Games-DB/releases/download/0.0.0.4/Casual.Games.DB.-.Full.-.preview.4.7z)<br>
 `Download Lite Version (without screenshots/thumbnails) [6.21 MB]:` [https://github.com/jackkoolage/Casual-Games-DB/releases/download/0.0.0.4/Casual.Games.DB.-.Lite.-.preview.4.zip](https://github.com/jackkoolage/Casual-Games-DB/releases/download/0.0.0.4/Casual.Games.DB.-.Lite.-.preview.4.zip)<br>
 `Help:` [https://github.com/jackkoolage/Casual-Games-DB/wiki](https://github.com/jackkoolage/Casual-Games-DB/wiki)<br>
 
