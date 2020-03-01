@@ -1,13 +1,14 @@
 ## Casual Games DB
 
 # Features:
-* More the 7000 full game
+* More then 7000 full game
 * Easy to use
 * Portable with no installation
 * Advanced search by names types size...
 * Built-in download client with a progress tracking
-* from 2000s to 2020
-* Contains games from:
+* Games from 2000s to 2020
+* Shows game name, size, type, release date, system requirements, play screenshots 
+* Contains games from Providers:
 * * big fish games
 * * game house
 * * reflexive arcade
