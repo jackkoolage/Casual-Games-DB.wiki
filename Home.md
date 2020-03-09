@@ -1,4 +1,5 @@
 ## Casual Games DB
+`Download:`[https://github.com/jackkoolage/Casual-Games-DB/releases](https://github.com/jackkoolage/Casual-Games-DB/releases)<br>
 
 # Features:
 * More then 7000 full game
